@@ -1,0 +1,1235 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kisi-Kisi Belajar PAS KKA — Kelas X Fase E</title>
+  <style>
+    :root {
+      --bg: #f6f8fc;
+      --surface: #ffffff;
+      --surface-soft: #f1f5f9;
+      --text: #0f172a;
+      --text-muted: #475569;
+      --border: #e2e8f0;
+      --primary: #2563eb;
+      --primary-soft: #eff6ff;
+      --primary-dark: #1d4ed8;
+      --accent-green: #059669;
+      --accent-green-soft: #ecfdf5;
+      --accent-amber: #d97706;
+      --accent-amber-soft: #fffbeb;
+      --accent-purple: #7c3aed;
+      --accent-purple-soft: #f5f3ff;
+      --accent-rose: #e11d48;
+      --accent-rose-soft: #fff1f2;
+      --radius: 14px;
+      --shadow: 0 2px 10px rgba(15, 23, 42, 0.05);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 20px 16px 48px;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    /* === HERO HEADER === */
+    .hero {
+      background: linear-gradient(135deg, #1e3a8a 0%, #2563eb 60%, #0284c7 100%);
+      color: #fff;
+      border-radius: 18px;
+      padding: 26px 28px;
+      box-shadow: 0 10px 26px rgba(37, 99, 235, 0.18);
+      margin-bottom: 20px;
+    }
+
+    .hero-badge {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.18);
+      border: 1px solid rgba(255, 255, 255, 0.28);
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      margin-bottom: 10px;
+    }
+
+    .hero h1 {
+      margin: 0 0 6px;
+      font-size: clamp(1.4rem, 2.8vw, 1.95rem);
+      line-height: 1.25;
+    }
+
+    .hero p {
+      margin: 0;
+      opacity: 0.92;
+      font-size: 0.96rem;
+      max-width: 720px;
+    }
+
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 16px;
+    }
+
+    .meta-pill {
+      background: rgba(255, 255, 255, 0.15);
+      padding: 6px 12px;
+      border-radius: 8px;
+      font-size: 0.84rem;
+      font-weight: 600;
+    }
+
+    /* === PROGRESS BAR === */
+    .progress-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px 20px;
+      box-shadow: var(--shadow);
+      margin-bottom: 18px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+    }
+
+    .progress-info {
+      flex: 1 1 260px;
+    }
+
+    .progress-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 8px;
+      font-size: 0.9rem;
+      font-weight: 700;
+    }
+
+    .progress-track {
+      width: 100%;
+      height: 10px;
+      background: var(--surface-soft);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, #10b981, #2563eb);
+      border-radius: 999px;
+      transition: width 0.25s ease;
+    }
+
+    /* === CONTROLS & FILTER PILLS === */
+    .controls-panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px 18px;
+      box-shadow: var(--shadow);
+      margin-bottom: 18px;
+    }
+
+    .search-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: end;
+      margin-bottom: 14px;
+    }
+
+    .field {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      flex: 1 1 220px;
+    }
+
+    .field label {
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+
+    .field input,
+    .field select {
+      padding: 9px 12px;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      font-size: 0.92rem;
+      background: #fff;
+      color: var(--text);
+      min-height: 40px;
+    }
+
+    .action-btns {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 9px 14px;
+      min-height: 40px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: #fff;
+      color: var(--text);
+      font-size: 0.86rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .btn:hover {
+      background: var(--surface-soft);
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #fff;
+    }
+
+    .btn-primary:hover {
+      background: var(--primary-dark);
+    }
+
+    .btn-ghost {
+      color: var(--text-muted);
+      font-size: 0.82rem;
+      padding: 6px 12px;
+      min-height: 34px;
+    }
+
+    .topic-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .topic-pill {
+      border: 1px solid var(--border);
+      background: var(--surface-soft);
+      color: var(--text-muted);
+      padding: 7px 13px;
+      border-radius: 999px;
+      font-size: 0.84rem;
+      font-weight: 600;
+      cursor: pointer;
+      min-height: 34px;
+      transition: all 0.15s ease;
+    }
+
+    .topic-pill:hover {
+      border-color: var(--primary);
+      color: var(--primary);
+    }
+
+    .topic-pill[aria-pressed="true"] {
+      background: var(--primary);
+      border-color: var(--primary);
+      color: #fff;
+    }
+
+    .result-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 14px;
+      font-size: 0.88rem;
+      color: var(--text-muted);
+    }
+
+    /* === STUDY CARDS GRID === */
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+      gap: 14px;
+    }
+
+    .study-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px 18px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      transition: transform 0.15s ease, border-color 0.15s ease;
+    }
+
+    .study-card:hover {
+      border-color: #93c5fd;
+    }
+
+    .study-card.is-done {
+      background: #f8fffb;
+      border-color: #86efac;
+    }
+
+    .card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .card-num-wrap {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .soal-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--text);
+      color: #fff;
+      font-weight: 700;
+      font-size: 0.82rem;
+      padding: 3px 10px;
+      border-radius: 6px;
+    }
+
+    .badge {
+      display: inline-block;
+      padding: 3px 9px;
+      border-radius: 999px;
+      font-size: 0.76rem;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .badge-pg { background: var(--accent-green-soft); color: var(--accent-green); }
+    .badge-essay { background: var(--accent-rose-soft); color: var(--accent-rose); }
+    .badge-c4 { background: var(--primary-soft); color: var(--primary); }
+    .badge-c5 { background: var(--accent-amber-soft); color: var(--accent-amber); }
+    .badge-c6 { background: var(--accent-purple-soft); color: var(--accent-purple); }
+
+    .card-topic {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--primary);
+      text-transform: uppercase;
+      letter-spacing: 0.3px;
+    }
+
+    .card-title {
+      margin: 0;
+      font-size: 1.05rem;
+      line-height: 1.35;
+      color: var(--text);
+    }
+
+    .card-desc {
+      margin: 0;
+      font-size: 0.91rem;
+      color: #334155;
+      flex: 1;
+    }
+
+    .keywords {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .kw-chip {
+      background: var(--surface-soft);
+      color: var(--text-muted);
+      font-size: 0.76rem;
+      font-weight: 600;
+      padding: 3px 8px;
+      border-radius: 6px;
+    }
+
+    .card-footer {
+      padding-top: 10px;
+      border-top: 1px dashed var(--border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .check-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      cursor: pointer;
+      min-height: 28px;
+    }
+
+    .check-label input {
+      width: 18px;
+      height: 18px;
+      accent-color: var(--accent-green);
+      cursor: pointer;
+    }
+
+    .study-card.is-done .check-label {
+      color: var(--accent-green);
+    }
+
+    /* === COMPACT TABLE VIEW === */
+    .table-wrapper {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      overflow: auto;
+      max-inline-size: 100%;
+      max-block-size: min(680px, 76vh);
+      container-type: inline-size;
+    }
+
+    table.study-table {
+      width: 100%;
+      border-collapse: separate;
+      border-spacing: 0;
+      font-size: 0.9rem;
+    }
+
+    table.study-table caption {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+    }
+
+    table.study-table thead {
+      position: sticky;
+      inset-block-start: 0;
+      z-index: 2;
+    }
+
+    table.study-table th,
+    table.study-table td {
+      padding: 11px 12px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+      text-align: left;
+    }
+
+    table.study-table thead th {
+      background: #1e293b;
+      color: #fff;
+      font-weight: 700;
+      font-size: 0.83rem;
+      white-space: nowrap;
+    }
+
+    table.study-table tbody th {
+      position: sticky;
+      inset-inline-start: 0;
+      background: #fff;
+      text-align: center;
+      font-weight: 700;
+      z-index: 1;
+    }
+
+    table.study-table tbody tr:nth-child(even) td,
+    table.study-table tbody tr:nth-child(even) th {
+      background: #f8fafc;
+    }
+
+    @container (width < 640px) {
+      .table-wrapper {
+        max-block-size: none;
+        border: none;
+        background: transparent;
+        box-shadow: none;
+      }
+      table.study-table,
+      table.study-table thead,
+      table.study-table tbody,
+      table.study-table tr,
+      table.study-table th,
+      table.study-table td {
+        display: block;
+      }
+      table.study-table thead { display: none; }
+      table.study-table tr {
+        background: #fff;
+        border: 1px solid var(--border);
+        border-radius: 10px;
+        margin-bottom: 12px;
+        overflow: hidden;
+      }
+      table.study-table tbody th {
+        position: static;
+        background: #1e293b !important;
+        color: #fff;
+        text-align: left;
+      }
+      table.study-table tbody th::before { content: "Soal No. "; }
+      table.study-table td:nth-child(2)::before { content: "Topik: "; font-weight: 700; color: var(--text-muted); }
+      table.study-table td:nth-child(3)::before { content: "Materi: "; font-weight: 700; color: var(--text-muted); }
+      table.study-table td:nth-child(4)::before { content: "Fokus Belajar: "; font-weight: 700; color: var(--text-muted); }
+    }
+
+    /* === TIPS FOOTER === */
+    .tips-box {
+      margin-top: 22px;
+      background: var(--primary-soft);
+      border: 1px solid #bfdbfe;
+      border-radius: var(--radius);
+      padding: 16px 20px;
+      font-size: 0.9rem;
+    }
+
+    .tips-box h2 {
+      margin: 0 0 8px;
+      font-size: 1rem;
+      color: #1e3a8a;
+    }
+
+    .tips-box ul {
+      margin: 0;
+      padding-left: 20px;
+    }
+
+    .tips-box li {
+      margin-bottom: 4px;
+    }
+
+    :where(a, button, input, select):focus-visible {
+      outline: 3px solid #2563eb;
+      outline-offset: 2px;
+    }
+
+    .hidden {
+      display: none !important;
+    }
+
+    /* === PRINT FRIENDLY === */
+    @media print {
+      @page {
+        size: A4 portrait;
+        margin: 12mm;
+      }
+      body {
+        background: #fff;
+        padding: 0;
+      }
+      .hero {
+        background: #1e3a8a !important;
+        color: #fff !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+        padding: 16px 20px;
+      }
+      .no-print {
+        display: none !important;
+      }
+      .cards-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 10px;
+      }
+      .study-card {
+        box-shadow: none;
+        break-inside: avoid;
+        padding: 12px;
+      }
+      .table-wrapper {
+        max-block-size: none !important;
+        overflow: visible !important;
+        box-shadow: none;
+      }
+      table.study-table thead {
+        position: static;
+      }
+      table.study-table tbody th {
+        position: static;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="hero">
+      <div class="hero-badge">Panduan Belajar PAS • Kurikulum Merdeka</div>
+      <h1>Kisi-Kisi Belajar: Koding &amp; Kecerdasan Artifisial (KKA)</h1>
+      <p>Gunakan kisi-kisi ini untuk memetakan materi yang perlu dipelajari sebelum Penilaian Akhir Semester (PAS) Kelas X Fase E. Centang setiap topik yang sudah kamu kuasai!</p>
+      <div class="hero-meta">
+        <span class="meta-pill">Kelas X / Fase E</span>
+        <span class="meta-pill">25 Pilihan Ganda + 5 Essay</span>
+        <span class="meta-pill">Waktu: 60 Menit</span>
+        <span class="meta-pill">Fokus Soal: Pemahaman &amp; Analisis (HOTS)</span>
+      </div>
+    </header>
+
+    <main>
+      <!-- PROGRES BELAJAR -->
+      <section class="progress-card no-print" aria-label="Progres Belajar Siswa">
+        <div class="progress-info">
+          <div class="progress-header">
+            <span>Progres Persiapan Belajar Kamu</span>
+            <span id="progressText" aria-live="polite">0 / 30 materi dipahami (0%)</span>
+          </div>
+          <div class="progress-track">
+            <div id="progressFill" class="progress-fill"></div>
+          </div>
+        </div>
+        <button type="button" class="btn btn-ghost" id="resetProgressBtn">Reset Progres</button>
+      </section>
+
+      <!-- FILTER & KONTROL -->
+      <section class="controls-panel no-print" aria-label="Pencarian dan Filter Topik">
+        <div class="search-row">
+          <div class="field">
+            <label for="searchInput">Cari materi atau kata kunci</label>
+            <input id="searchInput" type="search" placeholder="Misal: Google Flow, Python, Deepfake, Dekomposisi..." />
+          </div>
+          <div class="field" style="flex: 0 1 210px;">
+            <label for="filterBentuk">Bentuk Soal</label>
+            <select id="filterBentuk">
+              <option value="">Semua Bentuk (30 Soal)</option>
+              <option value="Pilihan Ganda">Pilihan Ganda (No. 1–25)</option>
+              <option value="Essay / Uraian">Essay / Uraian (No. 26–30)</option>
+            </select>
+          </div>
+          <div class="action-btns">
+            <button type="button" class="btn" id="toggleViewBtn" aria-pressed="false">Tampilan Tabel</button>
+            <button type="button" class="btn btn-primary" onclick="window.print()">Cetak Kisi-Kisi</button>
+          </div>
+        </div>
+
+        <div class="topic-pills" role="group" aria-label="Filter berdasarkan topik utama">
+          <button type="button" class="topic-pill" data-topic="" aria-pressed="true">Semua Topik (30)</button>
+          <button type="button" class="topic-pill" data-topic="Berpikir Komputasional" aria-pressed="false">Berpikir Komputasional (7)</button>
+          <button type="button" class="topic-pill" data-topic="Koding Python & Algoritma" aria-pressed="false">Koding Python &amp; Algoritma (5)</button>
+          <button type="button" class="topic-pill" data-topic="Kecerdasan Artifisial" aria-pressed="false">Kecerdasan Artifisial (4)</button>
+          <button type="button" class="topic-pill" data-topic="Google Flow & Prompting" aria-pressed="false">Google Flow &amp; Prompting (8)</button>
+          <button type="button" class="topic-pill" data-topic="Etika & Proyek AI" aria-pressed="false">Etika &amp; Proyek AI (6)</button>
+        </div>
+      </section>
+
+      <div class="result-bar no-print">
+        <span id="resultCount" aria-live="polite">Menampilkan 30 dari 30 kisi-kisi</span>
+        <span>Tip: Soal nomor 26–30 berbentuk studi kasus uraian (Essay).</span>
+      </div>
+
+      <!-- VIEW 1: KARTU BELAJAR -->
+      <section id="cardsView" class="cards-grid" aria-label="Daftar Kisi-Kisi Format Kartu"></section>
+
+      <!-- VIEW 2: TABEL RINGKAS -->
+      <div id="tableView" class="table-wrapper hidden" tabindex="0" role="region" aria-labelledby="tableCaption">
+        <table class="study-table">
+          <caption id="tableCaption">Daftar Ringkas Kisi-Kisi PAS Koding dan Kecerdasan Artifisial Kelas X</caption>
+          <thead>
+            <tr>
+              <th scope="col" style="width: 72px;">No. Soal</th>
+              <th scope="col" style="width: 170px;">Topik</th>
+              <th scope="col" style="width: 210px;">Materi Pokok</th>
+              <th scope="col">Yang Perlu Dipelajari</th>
+              <th scope="col" style="width: 120px;">Bentuk</th>
+              <th scope="col" style="width: 115px;">Level</th>
+            </tr>
+          </thead>
+          <tbody id="tableBody"></tbody>
+        </table>
+      </div>
+
+      <!-- TIPS PERSIAPAN UJIAN -->
+      <aside class="tips-box">
+        <h2>Tips Persiapan Sebelum Ujian</h2>
+        <ul>
+          <li>Pelajari kembali materi dasar berpikir komputasional (Dekomposisi, Pengenalan Pola, Abstraksi, Algoritma) di portal pembelajaran <a href="https://kka.smanegeri1babatlmg.sch.id/index.html#masalah" target="_blank" rel="noopener noreferrer"><strong>kka.smanegeri1babatlmg.sch.id</strong></a>.</li>
+          <li>Latih membaca alur kode <strong>Python</strong> (list, perulangan, kondisi bersarang, fungsi) dan telusuri langkah algoritma <strong>Bubble Sort</strong> serta <strong>Binary Search</strong> di atas kertas.</li>
+          <li>Pahami fitur utama <strong>Google Flow</strong> (Veo, Imagen, Lyria, <em>Character Consistency</em>, <em>Scenebuilder</em>) dan cara menyusun <strong>prompt</strong> serta <strong>storyboard</strong> yang jelas.</li>
+          <li>Siapkan ide <strong>proyek AI + Koding</strong> yang realistis untuk masalah di sekitar sekolah atau daerahmu sebagai persiapan soal Essay nomor 30.</li>
+        </ul>
+      </aside>
+    </main>
+  </div>
+
+  <script>
+    const KISI_DATA = [
+  {
+    "no": 1,
+    "topik": "Berpikir Komputasional",
+    "materi": "Masalah Kompleks Sehari-hari",
+    "pelajari": "Memahami alasan suatu persoalan sehari-hari (seperti memilih rute ke sekolah saat cuaca mendung, genangan air, kemacetan, dan batas waktu) dikategorikan sebagai masalah kompleks.",
+    "kataKunci": [
+      "Masalah Kompleks",
+      "Banyak Variabel",
+      "Ketidakpastian"
+    ],
+    "level": "C4 — Analisis",
+    "bentuk": "Pilihan Ganda"
+  },
+  {
+    "no": 2,
+    "topik": "Berpikir Komputasional",
+    "materi": "Cara Manusia vs AI Memecahkan Masalah",
+    "pelajari": "Membedakan bagaimana manusia memecahkan masalah secara natural (intuisi, pengalaman, empati) dibandingkan cara kerja AI (data berukuran besar, komputasi matematis, dan pola).",
+    "kataKunci": [
+      "Intuisi Manusia",
+      "Data & Pola AI",
+      "Pengenalan Ekspresi"
+    ],
+    "level": "C4 — Analisis",
+    "bentuk": "Pilihan Ganda"
+  },
+  {
+    "no": 3,
+    "topik": "Berpikir Komputasional",
+    "materi": "Dekomposisi (Memecah Masalah)",
+    "pelajari": "Mengenali penerapan dekomposisi dalam studi kasus pengembangan aplikasi atau proyek tim (memecah sistem besar menjadi modul-modul kecil yang bisa dikerjakan terpisah).",
+    "kataKunci": [
+      "Dekomposisi",
+      "Modul Mandiri",
+      "Kerja Tim"
+    ],
+    "level": "C4 — Analisis",
+    "bentuk": "Pilihan Ganda"
+  },
+  {
+    "no": 4,
+    "topik": "Berpikir Komputasional",
+    "materi": "Pengenalan Pola (Pattern Recognition)",
+    "pelajari": "Menganalisis cara algoritma media sosial (seperti TikTok/Instagram Reels) mengenali kebiasaan tontonan, durasi, dan interaksi untuk menyajikan rekomendasi konten.",
+    "kataKunci": [
+      "Pengenalan Pola",
+      "Algoritma FYP",
+      "Preferensi"
+    ],
+    "level": "C4 — Analisis",
+    "bentuk": "Pilihan Ganda"
+  },
+  {
+    "no": 5,
+    "topik": "Berpikir Komputasional",
+    "materi": "Abstraksi (Menyaring Informasi)",
+    "pelajari": "Mengevaluasi mengapa peta digital seperti Google Maps hanya menampilkan jalur dan nama jalan penting sambil menyembunyikan detail tidak relevan (noise).",
+    "kataKunci": [
+      "Abstraksi",
+      "Saring Noise",
+      "Fokus Inti"
+    ],
+    "level": "C5 — Evaluasi",
+    "bentuk": "Pilihan Ganda"
+  },
+  {
+    "no": 6,
+    "topik": "Berpikir Komputasional",
+    "materi": "Algoritma & Aturan JIKA–MAKA",
+    "pelajari": "Menganalisis ciri-ciri instruksi algoritma yang baik (runtut, logis, pasti/tidak ambigu, serta memiliki kondisi percabangan) pada kasus robot pembersih otomatis.",
+    "kataKunci": [
+      "Algoritma",
+      "Kondisi JIKA-MAKA",
+      "Tidak Ambigu"
+    ],
+    "level": "C4 — Analisis",
+    "bentuk": "Pilihan Ganda"
+  },
+  {
+    "no": 7,
+    "topik": "Koding Python & Algoritma",
+    "materi": "List Python, Perulangan & Filter Nilai",
+    "pelajari": "Berlatih membaca dan menelusuri (tracing) kode Python sederhana yang menghitung rata-rata sebuah list, menyaring angka dengan kondisi tertentu, lalu mencetak hasil akhir.",
+    "kataKunci": [
+      "Python List",
+      "sum() & len()",
+      "List Comprehension"
+    ],
+    "level": "C4 — Analisis",
+    "bentuk": "Pilihan Ganda"
+  },
+  {
+    "no": 8,
+    "topik": "Kecerdasan Artifisial",
+    "materi": "Evaluasi Model AI (Akurasi vs False Positive)",
+    "pelajari": "Membaca tabel hasil uji coba dua model AI penyaring komentar dan mengevaluasi mana yang lebih layak dipilih dengan mempertimbangkan kesalahan pemblokiran (false positive).",
+    "kataKunci": [
+      "Evaluasi Model",
+      "False Positive",
+      "Analisis Tabel"
+    ],
+    "level": "C5 — Evaluasi",
+    "bentuk": "Pilihan Ganda"
+  },
+  {
+    "no": 9,
+    "topik": "Kecerdasan Artifisial",
+    "materi": "Paradigma Belajar AI (Reinforcement Learning)",
+    "pelajari": "Mengenali jenis pembelajaran mesin di mana agen/robot virtual belajar mencari jalan keluar melalui percobaan mandiri berdasarkan poin hadiah (reward) dan hukuman (penalty).",
+    "kataKunci": [
+      "Reinforcement Learning",
+      "Reward & Penalty",
+      "Simulasi Robot"
+    ],
+    "level": "C4 — Analisis",
+    "bentuk": "Pilihan Ganda"
+  },
+  {
+    "no": 10,
+    "topik": "Koding Python & Algoritma",
+    "materi": "Algoritma Pencarian (Binary Search)",
+    "pelajari": "Memahami cara kerja pencarian biner (membagi dua himpunan data yang sudah terurut) dan menghitung berapa kali maksimal perbandingan yang dibutuhkan pada sekumpulan data.",
+    "kataKunci": [
+      "Binary Search",
+      "Data Terurut",
+      "Efisiensi Langkah"
+    ],
+    "level": "C4 — Analisis",
+    "bentuk": "Pilihan Ganda"
+  },
+  {
+    "no": 11,
+    "topik": "Google Flow & Prompting",
+    "materi": "Ekosistem & Model AI di Google Flow",
+    "pelajari": "Mengenal Google Flow (Google Labs) sebagai studio kreatif AI serta fungsi masing-masing model yang terintegrasi di dalamnya untuk video, gambar, teks, dan audio.",
+    "kataKunci": [
+      "Google Flow",
+      "Veo & Imagen",
+      "Gemini & Lyria"
+    ],
+    "level": "C4 — Analisis",
+    "bentuk": "Pilihan Ganda"
+  },
+  {
+    "no": 12,
+    "topik": "Google Flow & Prompting",
+    "materi": "Konsistensi Karakter di Google Flow",
+    "pelajari": "Mengetahui fitur khusus di Google Flow yang menjaga agar wajah, pakaian, dan wujud tokoh tetap sama dan konsisten di berbagai adegan video yang berbeda.",
+    "kataKunci": [
+      "Character Consistency",
+      "Serial Video",
+      "Aset Visual"
+    ],
+    "level": "C4 — Analisis",
+    "bentuk": "Pilihan Ganda"
+  },
+  {
+    "no": 13,
+    "topik": "Google Flow & Prompting",
+    "materi": "Menyusun Rangkaian Adegan di Google Flow",
+    "pelajari": "Memahami fitur di Google Flow yang dipakai untuk menyambungkan klip-klip video pendek menjadi alur cerita utuh lengkap dengan transisi dan musik latar.",
+    "kataKunci": [
+      "Scenebuilder",
+      "Alur Cerita",
+      "Transisi Video"
+    ],
+    "level": "C4 — Analisis",
+    "bentuk": "Pilihan Ganda"
+  },
+  {
+    "no": 14,
+    "topik": "Google Flow & Prompting",
+    "materi": "Prompt Video Sinematik yang Efektif",
+    "pelajari": "Membandingkan prompt video singkat vs prompt detail, serta memahami mengapa deskripsi sudut kamera, gerakan lensa, pencahayaan, gaya visual, dan resolusi menghasilkan video lebih baik.",
+    "kataKunci": [
+      "Prompt Video",
+      "Kamera & Lighting",
+      "Gaya Sinematik"
+    ],
+    "level": "C5 — Evaluasi",
+    "bentuk": "Pilihan Ganda"
+  },
+  {
+    "no": 15,
+    "topik": "Google Flow & Prompting",
+    "materi": "Struktur Formula Prompt yang Lengkap",
+    "pelajari": "Memahami komponen penting saat menulis perintah ke AI generatif (peran AI, konteks, tugas utama, batasan, dan format luaran yang diinginkan).",
+    "kataKunci": [
+      "Role & Context",
+      "Task & Constraints",
+      "Output Format"
+    ],
+    "level": "C4 — Analisis",
+    "bentuk": "Pilihan Ganda"
+  },
+  {
+    "no": 16,
+    "topik": "Google Flow & Prompting",
+    "materi": "Teknik Prompting Bertahap (Chain-of-Thought)",
+    "pelajari": "Mengenali perbedaan teknik prompting dasar dengan teknik yang meminta AI berpikir langkah demi langkah secara runtut untuk menyelesaikan soal logika kompleks.",
+    "kataKunci": [
+      "Chain-of-Thought",
+      "Langkah demi Langkah",
+      "Penalaran AI"
+    ],
+    "level": "C4 — Analisis",
+    "bentuk": "Pilihan Ganda"
+  },
+  {
+    "no": 17,
+    "topik": "Kecerdasan Artifisial",
+    "materi": "Overfitting pada Model Computer Vision",
+    "pelajari": "Menganalisis penyebab model AI pendeteksi gambar mendapat akurasi sangat tinggi saat latihan tetapi gagal saat diuji pada kondisi pencahayaan dan lingkungan nyata yang berbeda.",
+    "kataKunci": [
+      "Overfitting",
+      "Generalisasi",
+      "Variasi Data Latih"
+    ],
+    "level": "C4 — Analisis",
+    "bentuk": "Pilihan Ganda"
+  },
+  {
+    "no": 18,
+    "topik": "Kecerdasan Artifisial",
+    "materi": "Data Tidak Seimbang (Imbalanced Dataset)",
+    "pelajari": "Mengevaluasi bahaya dataset yang terlalu timpang (misalnya mayoritas data normal dan sangat sedikit data ancaman) yang membuat angka akurasi tampak tinggi padahal model gagal mendeteksi ancaman.",
+    "kataKunci": [
+      "Imbalanced Dataset",
+      "Akurasi Semu",
+      "Deteksi Anomali"
+    ],
+    "level": "C5 — Evaluasi",
+    "bentuk": "Pilihan Ganda"
+  },
+  {
+    "no": 19,
+    "topik": "Koding Python & Algoritma",
+    "materi": "Percabangan Bersarang (Nested IF)",
+    "pelajari": "Berlatih menelusuri pseudocode aturan JIKA–MAKA bersarang dengan dua kondisi atau lebih (operator DAN) untuk menentukan hasil keputusan akhir.",
+    "kataKunci": [
+      "Nested IF",
+      "Logika DAN",
+      "Tracing Pseudocode"
+    ],
+    "level": "C4 — Analisis",
+    "bentuk": "Pilihan Ganda"
+  },
+  {
+    "no": 20,
+    "topik": "Koding Python & Algoritma",
+    "materi": "Pengurutan Data (Bubble Sort)",
+    "pelajari": "Memahami cara kerja algoritma Bubble Sort dalam membandingkan dan menukar elemen berdekatan secara berurutan, khususnya melacak hasil setelah putaran pertama selesai.",
+    "kataKunci": [
+      "Bubble Sort",
+      "Ascending",
+      "Pass Pertama"
+    ],
+    "level": "C4 — Analisis",
+    "bentuk": "Pilihan Ganda"
+  },
+  {
+    "no": 21,
+    "topik": "Koding Python & Algoritma",
+    "materi": "Fungsi Modular & Return Value Python",
+    "pelajari": "Menelusuri kode Python yang menggunakan fungsi (`def`), parameter default, operasi hitung, nilai kembalian (`return`), dan kondisi satu baris untuk menentukan output tercetak.",
+    "kataKunci": [
+      "Fungsi def",
+      "Parameter Default",
+      "Return Value"
+    ],
+    "level": "C4 — Analisis",
+    "bentuk": "Pilihan Ganda"
+  },
+  {
+    "no": 22,
+    "topik": "Etika & Proyek AI",
+    "materi": "Bias Algoritma (Algorithmic Bias)",
+    "pelajari": "Menganalisis bagaimana data latih historis yang tidak merata atau tidak mewakili seluruh kelompok dapat membuat keputusan AI menjadi tidak adil.",
+    "kataKunci": [
+      "Algorithmic Bias",
+      "Data Historis",
+      "Keadilan AI"
+    ],
+    "level": "C4 — Analisis",
+    "bentuk": "Pilihan Ganda"
+  },
+  {
+    "no": 23,
+    "topik": "Etika & Proyek AI",
+    "materi": "Literasi Digital & Ancaman Deepfake",
+    "pelajari": "Mengenali ciri-ciri video manipulasi AI (deepfake) dan menentukan sikap bijak dalam memverifikasi kebenaran informasi sebelum mempercayai atau menyebarkannya.",
+    "kataKunci": [
+      "Deepfake",
+      "Cek Fakta",
+      "Literasi Digital"
+    ],
+    "level": "C5 — Evaluasi",
+    "bentuk": "Pilihan Ganda"
+  },
+  {
+    "no": 24,
+    "topik": "Etika & Proyek AI",
+    "materi": "Etika Kejujuran & Atribusi Karya AI",
+    "pelajari": "Mengevaluasi persoalan etika akademik dan transparansi ketika seseorang menggunakan gambar buatan AI generatif dalam kompetisi tanpa mencantumkan atribusi AI.",
+    "kataKunci": [
+      "Etika Akademik",
+      "Hak Cipta",
+      "Transparansi AI"
+    ],
+    "level": "C5 — Evaluasi",
+    "bentuk": "Pilihan Ganda"
+  },
+  {
+    "no": 25,
+    "topik": "Etika & Proyek AI",
+    "materi": "Tahapan Pengembangan Proyek AI",
+    "pelajari": "Memahami urutan langkah yang sistematis dalam membangun proyek nyata berbasis AI dan perangkat keras (mulai dari rumusan masalah, data, pelatihan model, integrasi, hingga uji coba).",
+    "kataKunci": [
+      "Siklus Proyek AI",
+      "Dataset",
+      "Integrasi Sistem"
+    ],
+    "level": "C4 — Analisis",
+    "bentuk": "Pilihan Ganda"
+  },
+  {
+    "no": 26,
+    "topik": "Berpikir Komputasional",
+    "materi": "Memecahkan Masalah Kompleks dengan 4 Pilar CT",
+    "pelajari": "Berlatih memecahkan studi kasus nyata di sekolah (kepadatan antrean kantin) dengan: (1) memecah jadi sub-masalah (dekomposisi), (2) menemukan pola & menyaring data penting vs noise (abstraksi), dan (3) menulis pseudocode alur pemesanan digital.",
+    "kataKunci": [
+      "Dekomposisi",
+      "Pola & Abstraksi",
+      "Pseudocode Pre-Order"
+    ],
+    "level": "C6 — Kreasi",
+    "bentuk": "Essay / Uraian"
+  },
+  {
+    "no": 27,
+    "topik": "Google Flow & Prompting",
+    "materi": "Studi Kasus Perbaikan Prompt & Few-Shot",
+    "pelajari": "Berlatih menganalisis mengapa sebuah prompt menghasilkan jawaban yang tidak sesuai target pembaca, merancang ulang prompt lengkap (Role, Context, Audience, Task, Constraints, Format), serta membedakan Zero-Shot dan Few-Shot Prompting disertai contoh.",
+    "kataKunci": [
+      "Perbaikan Prompt",
+      "Framework Prompt",
+      "Zero vs Few-Shot"
+    ],
+    "level": "C6 — Kreasi",
+    "bentuk": "Essay / Uraian"
+  },
+  {
+    "no": 28,
+    "topik": "Google Flow & Prompting",
+    "materi": "Merancang Konten Video Digital dengan Google Flow",
+    "pelajari": "Berlatih menyusun storyboard 4 adegan untuk video edukasi pendek (visual, narasi, mood, durasi), menulis prompt bahasa Inggris yang detail untuk model Veo, serta menjelaskan fungsi Character Consistency, Scenebuilder, dan audio Lyria.",
+    "kataKunci": [
+      "Storyboard 4 Scene",
+      "Prompt Veo (EN)",
+      "Google Flow Studio"
+    ],
+    "level": "C6 — Kreasi",
+    "bentuk": "Essay / Uraian"
+  },
+  {
+    "no": 29,
+    "topik": "Etika & Proyek AI",
+    "materi": "Analisis Algorithmic Bias, Deepfake & SOP Verifikasi",
+    "pelajari": "Mempelajari penyebab munculnya bias algoritma dan contoh dampaknya, bahaya penyebaran deepfake beserta 3 langkah SOP cek fakta bagi pelajar, serta membandingkan sifat bahaya keduanya secara kritis.",
+    "kataKunci": [
+      "Algorithmic Bias",
+      "SOP Cek Deepfake",
+      "Etika Masyarakat"
+    ],
+    "level": "C5 — Evaluasi",
+    "bentuk": "Essay / Uraian"
+  },
+  {
+    "no": 30,
+    "topik": "Etika & Proyek AI",
+    "materi": "Merancang Proposal Proyek Inovasi AI & Koding",
+    "pelajari": "Menyiapkan ide rancangan proyek nyata di lingkungan sekolah/daerah yang menggabungkan Python dan AI: judul & latar belakang masalah, arsitektur teknis (library Python, alur input–proses–output, diseminasi konten digital), timeline 4 minggu, serta tantangan teknis & etika privasi.",
+    "kataKunci": [
+      "Proposal Proyek",
+      "Python + AI",
+      "Timeline & Risiko"
+    ],
+    "level": "C6 — Kreasi",
+    "bentuk": "Essay / Uraian"
+  }
+];
+    const STORAGE_KEY = 'kka_fase_e_progress_v1';
+
+    let activeTopic = '';
+    let isTableView = false;
+    let learnedSet = new Set();
+
+    try {
+      const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || '[]');
+      if (Array.isArray(saved)) learnedSet = new Set(saved);
+    } catch (_) {}
+
+    const cardsView = document.getElementById('cardsView');
+    const tableView = document.getElementById('tableView');
+    const tableBody = document.getElementById('tableBody');
+    const searchInput = document.getElementById('searchInput');
+    const filterBentuk = document.getElementById('filterBentuk');
+    const toggleViewBtn = document.getElementById('toggleViewBtn');
+    const resultCount = document.getElementById('resultCount');
+    const progressText = document.getElementById('progressText');
+    const progressFill = document.getElementById('progressFill');
+    const resetProgressBtn = document.getElementById('resetProgressBtn');
+    const topicButtons = document.querySelectorAll('.topic-pill');
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#39;');
+    }
+
+    function saveProgress() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify([...learnedSet]));
+      } catch (_) {}
+    }
+
+    function updateProgressUI() {
+      const done = learnedSet.size;
+      const total = KISI_DATA.length;
+      const pct = Math.round((done / total) * 100);
+      progressText.textContent = `${done} / ${total} materi dipahami (${pct}%)`;
+      progressFill.style.width = pct + '%';
+    }
+
+    function levelBadgeClass(level) {
+      if (level.startsWith('C4')) return 'badge badge-c4';
+      if (level.startsWith('C5')) return 'badge badge-c5';
+      return 'badge badge-c6';
+    }
+
+    function bentukBadgeClass(bentuk) {
+      return bentuk === 'Pilihan Ganda' ? 'badge badge-pg' : 'badge badge-essay';
+    }
+
+    function getFilteredItems() {
+      const q = searchInput.value.trim().toLowerCase();
+      const bt = filterBentuk.value;
+      return KISI_DATA.filter(item => {
+        const matchTopic = !activeTopic || item.topik === activeTopic;
+        const matchBentuk = !bt || item.bentuk === bt;
+        const hay = [
+          item.topik,
+          item.materi,
+          item.pelajari,
+          item.kataKunci.join(' '),
+          String(item.no)
+        ].join(' ').toLowerCase();
+        const matchSearch = !q || hay.includes(q);
+        return matchTopic && matchBentuk && matchSearch;
+      });
+    }
+
+    function render() {
+      const items = getFilteredItems();
+      resultCount.textContent = `Menampilkan ${items.length} dari ${KISI_DATA.length} kisi-kisi`;
+
+      if (items.length === 0) {
+        cardsView.innerHTML = '<div class="study-card"><p class="card-desc">Tidak ada materi yang cocok dengan pencarianmu. Coba kata kunci lain atau pilih "Semua Topik".</p></div>';
+        tableBody.innerHTML = '<tr><td colspan="6">Tidak ada materi yang cocok dengan filter.</td></tr>';
+        return;
+      }
+
+      cardsView.innerHTML = items.map(item => {
+        const done = learnedSet.has(item.no);
+        const kws = item.kataKunci.map(k => `<span class="kw-chip">${escapeHtml(k)}</span>`).join('');
+        return `
+          <article class="study-card ${done ? 'is-done' : ''}">
+            <div class="card-top">
+              <div class="card-num-wrap">
+                <span class="soal-num">No. ${item.no}</span>
+                <span class="${bentukBadgeClass(item.bentuk)}">${escapeHtml(item.bentuk)}</span>
+              </div>
+              <span class="${levelBadgeClass(item.level)}">${escapeHtml(item.level)}</span>
+            </div>
+            <div class="card-topic">${escapeHtml(item.topik)}</div>
+            <h2 class="card-title">${escapeHtml(item.materi)}</h2>
+            <p class="card-desc">${escapeHtml(item.pelajari)}</p>
+            <div class="keywords">${kws}</div>
+            <div class="card-footer no-print">
+              <label class="check-label">
+                <input type="checkbox" data-no="${item.no}" ${done ? 'checked' : ''} />
+                <span>${done ? 'Sudah dipahami' : 'Tandai sudah paham'}</span>
+              </label>
+            </div>
+          </article>
+        `;
+      }).join('');
+
+      tableBody.innerHTML = items.map(item => `
+        <tr>
+          <th scope="row">${item.no}</th>
+          <td>${escapeHtml(item.topik)}</td>
+          <td><strong>${escapeHtml(item.materi)}</strong></td>
+          <td>${escapeHtml(item.pelajari)}</td>
+          <td><span class="${bentukBadgeClass(item.bentuk)}">${escapeHtml(item.bentuk)}</span></td>
+          <td><span class="${levelBadgeClass(item.level)}">${escapeHtml(item.level)}</span></td>
+        </tr>
+      `).join('');
+    }
+
+    cardsView.addEventListener('change', (e) => {
+      const cb = e.target;
+      if (!cb.matches('input[type="checkbox"][data-no]')) return;
+      const no = Number(cb.dataset.no);
+      if (cb.checked) learnedSet.add(no);
+      else learnedSet.delete(no);
+      saveProgress();
+      updateProgressUI();
+      render();
+    });
+
+    topicButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        activeTopic = btn.dataset.topic;
+        topicButtons.forEach(b => b.setAttribute('aria-pressed', String(b === btn)));
+        render();
+      });
+    });
+
+    toggleViewBtn.addEventListener('click', () => {
+      isTableView = !isTableView;
+      toggleViewBtn.setAttribute('aria-pressed', String(isTableView));
+      toggleViewBtn.textContent = isTableView ? 'Tampilan Kartu' : 'Tampilan Tabel';
+      cardsView.classList.toggle('hidden', isTableView);
+      tableView.classList.toggle('hidden', !isTableView);
+    });
+
+    resetProgressBtn.addEventListener('click', () => {
+      learnedSet.clear();
+      saveProgress();
+      updateProgressUI();
+      render();
+    });
+
+    searchInput.addEventListener('input', render);
+    filterBentuk.addEventListener('change', render);
+
+    updateProgressUI();
+    render();
+  </script>
+</body>
+</html>
